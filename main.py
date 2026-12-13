@@ -70,5 +70,6 @@ def main():
         else:
             print("Неверный пункт меню.")
 
+
 if __name__ == "__main__":
     main()
